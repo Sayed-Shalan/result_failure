@@ -1,0 +1,17 @@
+name: result_failure
+description: A typed Result and Failure model for Dart with map, chain, recover, guard and error-to-failure mapping.
+version: 0.1.0
+repository: https://github.com/Sayed-Shalan/result_failure
+issue_tracker: https://github.com/Sayed-Shalan/result_failure/issues
+topics:
+  - result
+  - error-handling
+  - failure
+  - functional
+
+environment:
+  sdk: ^3.4.0
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0
